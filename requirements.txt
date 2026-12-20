@@ -1,0 +1,4 @@
+cryptography   # used ONLY in tests, to cross-check the from-scratch EC code
+pytest
+matplotlib
+streamlit      # for the app (next step)
